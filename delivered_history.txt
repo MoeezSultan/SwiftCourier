@@ -1,0 +1,21 @@
+PKG1,Anarkali,1-Day,10kg,Delivered,Anarkali
+PKG1,Anarkali,Overnight,2.5kg,Delivered,Anarkali
+PKG3,Shalimar Garden,1-Day,3.5kg,Delivered,Shalimar Garden
+PKG5,Mall Road,3+ Days,4.5kg,Delivered,Mall Road
+PKG2,Mughalpura,Overnight,1.2kg,Delivered,Mughalpura
+PKG6,Mughalpura,3+ Days,3.2kg,Delivered,Mughalpura
+PKG4,Garhi Shahu,1-Day,2kg,Delivered,Garhi Shahu
+PKG1,Anarkali,Overnight,2.5kg,Delivered,Anarkali
+PKG3,Shalimar Garden,1-Day,3.5kg,Delivered,Shalimar Garden
+PKG5,Mall Road,3+ Days,4.5kg,Delivered,Mall Road
+PKG2,Mughalpura,Overnight,1.2kg,Delivered,Mughalpura
+PKG6,Mughalpura,3+ Days,3.2kg,Delivered,Mughalpura
+PKG4,Garhi Shahu,1-Day,2kg,Delivered,Garhi Shahu
+PKG2,Anarkali,Overnight,2.5kg,Delivered,Anarkali
+PKG4,Shalimar Garden,1-Day,3.5kg,Delivered,Shalimar Garden
+PKG1,Shalimar Garden,3+ Days,56kg,Delivered,Shalimar Garden
+PKG3,Mughalpura,Overnight,1.2kg,Delivered,Mughalpura
+PKG6,Mall Road,3+ Days,4.5kg,Delivered,Mall Road
+PKG5,Garhi Shahu,1-Day,2kg,Delivered,Garhi Shahu
+PKG7,Mughalpura,3+ Days,3.2kg,Delivered,Mughalpura
+PKG8,Garhi Shahu,1-Day,34kg,Delivered,Garhi Shahu
